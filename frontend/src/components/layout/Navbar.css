@@ -1,0 +1,176 @@
+/* Floating Glassmorphism Navbar */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+    background: transparent;
+}
+
+/* Single Floating Glass Container */
+.navbar-glass-container {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 12px 24px;
+
+    /* Glassmorphism Effect */
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    /* Capsule Shape */
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+
+    /* Soft Shadow */
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.06);
+
+    /* Smooth Transitions */
+    transition: all 0.3s ease;
+}
+
+.navbar-glass-container:hover {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Brand */
+.navbar-brand {
+    color: var(--color-primary);
+    font-size: 1.25rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.25s ease;
+}
+
+.navbar-brand:hover {
+    color: var(--color-secondary);
+}
+
+/* Navigation Links Container */
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Nav Items */
+.nav-item {
+    color: var(--color-text);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 8px 16px;
+    border-radius: 999px;
+    transition: all 0.25s ease;
+    white-space: nowrap;
+}
+
+.nav-item:hover {
+    color: var(--color-primary);
+    background: rgba(10, 146, 162, 0.08);
+}
+
+/* Login Button */
+.nav-login {
+    background: var(--color-primary);
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 8px 20px;
+    border-radius: 999px;
+    transition: all 0.25s ease;
+    white-space: nowrap;
+}
+
+.nav-login:hover {
+    transform: scale(1.03);
+    box-shadow: 0 2px 8px rgba(10, 146, 162, 0.25);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .navbar-glass-container {
+        gap: 24px;
+        padding: 10px 20px;
+    }
+
+    .navbar-links {
+        gap: 4px;
+    }
+
+    .nav-item {
+        padding: 7px 14px;
+        font-size: 0.9rem;
+    }
+
+    .nav-login {
+        padding: 7px 18px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 16px 12px;
+    }
+
+    .navbar-glass-container {
+        gap: 16px;
+        padding: 10px 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar-brand {
+        font-size: 1.1rem;
+    }
+
+    .navbar-links {
+        gap: 4px;
+    }
+
+    .nav-item {
+        padding: 6px 12px;
+        font-size: 0.85rem;
+    }
+
+    .nav-login {
+        padding: 6px 16px;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .navbar {
+        padding: 12px 8px;
+    }
+
+    .navbar-glass-container {
+        gap: 12px;
+        padding: 8px 12px;
+        max-width: calc(100vw - 16px);
+    }
+
+    .navbar-brand {
+        font-size: 1rem;
+    }
+
+    .navbar-links {
+        gap: 2px;
+    }
+
+    .nav-item {
+        padding: 6px 10px;
+        font-size: 0.8rem;
+    }
+
+    .nav-login {
+        padding: 6px 14px;
+        font-size: 0.8rem;
+    }
+}
